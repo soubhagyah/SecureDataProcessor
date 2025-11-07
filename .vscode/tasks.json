@@ -1,0 +1,27 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Maven: Build",
+			"type": "shell",
+			"command": "./mvnw clean compile",
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Maven: Test",
+			"type": "shell",
+			"command": "./mvnw test",
+			"problemMatcher": [],
+			"group": "test"
+		},
+		{
+			"label": "Maven: Run Demo",
+			"type": "shell",
+			"command": "./mvnw exec:java",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
