@@ -1,0 +1,124 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.4",
+  "serialNumber": "urn:uuid:secure-data-processor-1.0.0",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2025-11-07T11:42:00Z",
+    "tools": [
+      {
+        "vendor": "Maven",
+        "name": "maven-compiler-plugin",
+        "version": "3.11.0"
+      }
+    ],
+    "component": {
+      "bom-ref": "secure-data-processor-1.0.0",
+      "type": "application",
+      "name": "SecureDataProcessor",
+      "version": "1.0.0",
+      "description": "A secure data processing application demonstrating JSON serialization and cryptographic operations",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "jackson-databind-2.8.11.4",
+      "type": "library",
+      "name": "jackson-databind",
+      "group": "com.fasterxml.jackson.core",
+      "version": "2.8.11.4",
+      "description": "General data-binding functionality for Jackson: works on core streaming API",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.8.11.4"
+    },
+    {
+      "bom-ref": "spring-context-5.3.39",
+      "type": "library",
+      "name": "spring-context",
+      "group": "org.springframework",
+      "version": "5.3.39",
+      "description": "Spring Context",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-context@5.3.39"
+    },
+    {
+      "bom-ref": "spring-web-5.3.39",
+      "type": "library",
+      "name": "spring-web",
+      "group": "org.springframework",
+      "version": "5.3.39",
+      "description": "Spring Web",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-web@5.3.39"
+    },
+    {
+      "bom-ref": "bcprov-jdk15on-1.70",
+      "type": "library",
+      "name": "bcprov-jdk15on",
+      "group": "org.bouncycastle",
+      "version": "1.70",
+      "description": "The Bouncy Castle Crypto package is a Java implementation of cryptographic algorithms",
+      "licenses": [
+        {
+          "license": {
+            "name": "Bouncy Castle Licence"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.70"
+    },
+    {
+      "bom-ref": "bcpkix-jdk15on-1.70",
+      "type": "library",
+      "name": "bcpkix-jdk15on",
+      "group": "org.bouncycastle",
+      "version": "1.70",
+      "description": "The Bouncy Castle Java APIs for CMS, PKCS, EAC, TSP, CMP, CRMF, OCSP, and certificate generation",
+      "licenses": [
+        {
+          "license": {
+            "name": "Bouncy Castle Licence"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.bouncycastle/bcpkix-jdk15on@1.70"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "secure-data-processor-1.0.0",
+      "dependsOn": [
+        "jackson-databind-2.8.11.4",
+        "spring-context-5.3.39",
+        "spring-web-5.3.39",
+        "bcprov-jdk15on-1.70",
+        "bcpkix-jdk15on-1.70"
+      ]
+    }
+  ]
+}

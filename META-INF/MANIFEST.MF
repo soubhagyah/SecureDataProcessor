@@ -1,0 +1,18 @@
+Manifest-Version: 1.0
+Implementation-Title: SecureDataProcessor
+Implementation-Version: 1.0.0
+Specification-Vendor: Example Organization
+Specification-Title: A secure data processing application demonstratin
+ g JSON serialization and cryptographic operations using Jackson, Spri
+ ng Framework, and Bouncy Castle
+Class-Path: jackson-databind-2.8.11.4.jar jackson-annotations-2.8.0.ja
+ r jackson-core-2.8.10.jar spring-context-5.3.39.jar spring-aop-5.3.39
+ .jar spring-beans-5.3.39.jar spring-core-5.3.39.jar spring-jcl-5.3.39
+ .jar spring-expression-5.3.39.jar spring-web-5.3.39.jar bcprov-jdk15o
+ n-1.70.jar bcpkix-jdk15on-1.70.jar bcutil-jdk15on-1.70.jar
+Build-Jdk-Spec: 1.8
+Created-By: Maven JAR Plugin 3.3.0
+Specification-Version: 1.0.0
+Main-Class: com.example.demo.DemoApplication
+Implementation-Vendor: Soubhagya Hota
+

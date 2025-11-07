@@ -41,6 +41,9 @@ SecureDataProcessor/
 │   └── tasks.json                        # VS Code build tasks
 ├── pom.xml                               # Maven configuration
 ├── mvnw                                  # Maven wrapper script
+├── LICENSE                               # MIT License file
+├── SECURITY.md                           # Security policy and guidelines
+├── sbom.json                             # Software Bill of Materials (SBOM)
 └── README.md                             # This file
 ```
 
@@ -134,7 +137,29 @@ Available MessageDigest algorithms from BC: [List of supported algorithms]
 === SecureDataProcessor Completed Successfully ===
 ```
 
-## 🔧 Development
+## � Security & SCA Scanning
+
+This project is designed to be SCA (Software Composition Analysis) tool friendly:
+
+### Security Documentation
+- **LICENSE**: MIT License for clear licensing information
+- **SECURITY.md**: Security policy and vulnerability reporting
+- **sbom.json**: Software Bill of Materials in CycloneDX format
+
+### Maven Metadata
+- Comprehensive project information in `pom.xml`
+- Proper manifest generation with component identification
+- Clear dependency versions and licensing information
+- Developer and organization information
+
+### Component Identification
+All dependencies include:
+- Explicit version declarations
+- Group ID and artifact ID information
+- License information where available
+- Clear dependency tree structure
+
+## �🔧 Development
 
 ### Adding New Features
 1. Create new service classes in `src/main/java/com/example/demo/`

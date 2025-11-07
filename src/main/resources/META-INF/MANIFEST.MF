@@ -1,0 +1,12 @@
+Manifest-Version: 1.0
+Implementation-Title: SecureDataProcessor
+Implementation-Version: 1.0.0
+Implementation-Vendor: Soubhagya Hota
+Specification-Title: Secure Data Processing Application
+Specification-Version: 1.0.0
+Specification-Vendor: Example Organization
+Main-Class: com.example.demo.DemoApplication
+Created-By: Maven ${maven.version}
+Built-By: ${user.name}
+Build-Jdk: ${java.version}
+Class-Path: jackson-databind-2.8.11.4.jar jackson-core-2.8.11.4.jar jackson-annotations-2.8.0.jar spring-context-5.3.39.jar spring-web-5.3.39.jar bcprov-jdk15on-1.70.jar bcpkix-jdk15on-1.70.jar
